@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+</head>
+<style>
+         
+         body {
+            text-transform: capitalize;
+            font-size: 30px;
+         }   
+         
+         header {
+            background-color: rgb(35, 5, 185);
+            text-align: center;
+            border-radius: 30px;
+            padding: 25px;
+            margin: 15px;
+            
+         }
+
+         nav {
+            background-color: rgb(246, 198, 6);
+            border-radius: 30px;
+            padding: 25px;
+            text-align: center;
+            margin: 15px;
+
+         }
+         
+         .side {
+            background-color: rgb(243, 5, 5);
+            padding: 25px;
+            border-radius: 30px;
+            padding: 25px;
+            margin: 5px;
+            height: 480px;
+            margin-right: 8px;
+            flex:1 1 10%
+         }
+
+         
+        .main {
+         display: flex;
+         flex-wrap: nowrap;
+        }
+        
+        .main-container {
+            flex-direction: column;
+            width: 100%;
+        }
+        
+        .sec1 {
+               background-color: rgb(96, 4, 177);
+               
+               text-align: center;
+               border-radius: 30px;
+               padding: 60px;
+               margin-bottom: 5px;
+
+        }
+
+        .sec0 {
+               display: flex;
+               gap: 20px;                
+               justify-content: center; 
+               padding: 20px;
+               justify-content: space-around;
+               flex-wrap: wrap;
+               box-sizing: border-box;
+                
+         }
+
+         .sec2 {
+            background-color: rgb(5, 184, 68);
+            flex-grow: 1;
+            text-align: center;
+            text-align: bottom;
+            height: 210px;
+            border-radius: 20px;
+            padding: 70px;
+            
+            
+         }
+
+         .sec3 {
+            background-color: rgb(244, 131, 74);
+            flex-grow: 1;
+            text-align: center;
+            border-radius: 20px;
+            padding: 70px;
+         }
+        
+         footer {
+            background-color: rgb(9, 239, 132);
+            text-align: center;
+            border-radius: 30px;
+            padding: 25px;
+            margin: 15px;
+            flex-wrap: wrap;
+            
+         }
+
+</style>
+<body>
+        
+        <header>Header</header>
+         <nav>navigation</nav>
+
+        <main class="main">
+         <aside class="side">side bar</aside>
+            
+            <div class="main-container">
+
+               <div class="sec1">Sec1</div>
+               <div class="sec0">
+               <div class="sec2">Sec2</div>
+               <div class="sec3">Sec3</div>
+               </div>   
+            </div>
+        </main>
+        
+        <footer>footer</footer>
+      
+</body>
+</html>
